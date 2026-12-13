@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=DocuVault
+Comment=Build and search an Obsidian document vault with a local LLM
+Comment[da]=Byg og søg i en Obsidian-dokumentboks med en lokal LLM
+Exec=docuvault
+Icon=docuvault
+Categories=Utility;Office;
+Terminal=false
+StartupWMClass=docuvault
